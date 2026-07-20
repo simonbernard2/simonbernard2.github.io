@@ -271,10 +271,9 @@ h2 {
 }
 
 .hero-photo .photo-frame img {
-  object-position: 60% center;
+  object-position: 55% center;
   -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 30%);
   mask-image: linear-gradient(to right, transparent 0%, #000 30%);
-  filter: brightness(0.75) contrast(1.05) saturate(0.85);
 }
 
 .hero-photo::after {
