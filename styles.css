@@ -124,6 +124,7 @@ h2 {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
 }
 
 .photo-frame.missing img {
@@ -270,6 +271,7 @@ h2 {
 }
 
 .hero-photo .photo-frame img {
+  object-position: 60% center;
   -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 30%);
   mask-image: linear-gradient(to right, transparent 0%, #000 30%);
   filter: brightness(0.75) contrast(1.05) saturate(0.85);
@@ -379,6 +381,7 @@ h2 {
 }
 
 .about-photo img {
+  object-position: 52% 42%;
   filter: sepia(0.35) brightness(0.85) contrast(1.05);
 }
 
@@ -625,6 +628,7 @@ form button:disabled {
   }
 
   .hero-photo .photo-frame img {
+    object-position: center 44%;
     -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 25%);
     mask-image: linear-gradient(to bottom, transparent 0%, #000 25%);
   }
