@@ -2,6 +2,23 @@ const WORKER_URL = "https://contact.simonbernard.workers.dev";
 const SITEVERIFY_URL =
   "https://turnstile-siteverify-simonbernard-ca.simonbernard.workers.dev";
 
+const navToggle = document.querySelector(".nav-toggle");
+const siteNav = document.getElementById("site-nav");
+
+navToggle.addEventListener("click", () => {
+  const open = siteNav.classList.toggle("open");
+  navToggle.setAttribute("aria-expanded", open);
+});
+
+siteNav.addEventListener("click", (e) => {
+  if (e.target.tagName === "A") {
+    siteNav.classList.remove("open");
+    navToggle.setAttribute("aria-expanded", "false");
+  }
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
 const form = document.getElementById("contact-form");
 const formStatus = document.getElementById("form-status");
 const submitButton = form.querySelector("button");
